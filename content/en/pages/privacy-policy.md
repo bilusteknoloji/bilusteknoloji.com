@@ -42,6 +42,12 @@ explanation of each one.
 Some of our apps may show ads through **Google AdMob**. Ads are what allow us
 to offer these apps to you at **no cost**.
 
+Through **AdMob mediation**, some of our apps may also show ads from **Unity
+Ads**, **Liftoff Monetize (Vungle)** and **Pangle**. To deliver and measure
+ads, these advertising partners may process technical data such as **device
+information**, **IP address**, **ad interactions** and, where your permission
+or device settings allow it, your **advertising identifier**.
+
 Ads are **personalized to your interests only if you allow it**. If you
 decline, the app **keeps working exactly the same** — you will simply see
 **more generic** ads.
@@ -113,6 +119,12 @@ privacy policies, are:
 - **Google AdMob**, **Google Analytics**, **Firebase Analytics**, **Firebase
   Crashlytics** —
   [Google Privacy Policy](https://policies.google.com/privacy)
+- **Unity Ads** —
+  [Unity Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+- **Liftoff Monetize (Vungle)** —
+  [Liftoff Privacy Policy](https://liftoff.ai/privacy-policy/)
+- **Pangle** —
+  [Pangle Privacy Policy](https://www.pangleglobal.com/privacy)
 - **AppsFlyer** —
   [AppsFlyer Privacy Policy](https://www.appsflyer.com/legal/services-privacy-policy/)
 - **Meta (Facebook) SDK** —
