@@ -42,6 +42,12 @@ yararlanıyoruz. Aşağıda bunları **açıkça** ve **sade** bir dille anlatı
 Bazı uygulamalarımız **Google AdMob** aracılığıyla reklam gösterebilir.
 Reklamlar, uygulamayı sizin için **ücretsiz** tutmamızı sağlar.
 
+Bazı uygulamalarımız **AdMob aracılığı (mediation)** üzerinden **Unity Ads**,
+**Liftoff Monetize (Vungle)** ve **Pangle** reklamları da gösterebilir. Bu
+reklam ortakları, reklam göstermek ve ölçmek için **cihaz bilgileri**, **IP
+adresi**, **reklam etkileşimleri** ve izniniz ya da cihaz ayarlarınız elverdiği
+ölçüde **reklam tanımlayıcınız** gibi teknik verileri işleyebilir.
+
 Reklamların **ilgi alanlarınıza göre kişiselleştirilmesi** yalnızca **siz izin
 verirseniz** gerçekleşir. İzin vermezseniz uygulama **aynı şekilde çalışmaya
 devam eder**; yalnızca **daha genel** reklamlar görürsünüz.
@@ -114,6 +120,12 @@ politikaları şunlardır:
 - **Google AdMob**, **Google Analytics**, **Firebase Analytics**, **Firebase
   Crashlytics** —
   [Google Gizlilik Politikası](https://policies.google.com/privacy)
+- **Unity Ads** —
+  [Unity Gizlilik Politikası](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+- **Liftoff Monetize (Vungle)** —
+  [Liftoff Gizlilik Politikası](https://liftoff.ai/privacy-policy/)
+- **Pangle** —
+  [Pangle Gizlilik Politikası](https://www.pangleglobal.com/privacy)
 - **AppsFlyer** —
   [AppsFlyer Gizlilik Politikası](https://www.appsflyer.com/legal/services-privacy-policy/)
 - **Meta (Facebook) SDK** —
